@@ -27,3 +27,9 @@ Instituição: Instituto Ame e Vida
 
 Status do projeto
 Em desenvolvimento.
+## Como rodar o projeto
+
+```bash
+git clone https://github.com/Ronaldoshows/Instituto-Ame-e-vida-.git
+cd Instituto-Ame-e-vida-
+npm install
